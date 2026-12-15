@@ -1,92 +1,87 @@
-# Hi, I'm Gabriel Cruz (Folskyy)
+# Gabriel Vieira da Cruz
 
-**AI/ML Engineer | Computer Engineering Student | Applied AI Research**
+**AI Engineer · Computer Engineering Undergraduate**  
+Federal University of Technology – Paraná (UTFPR), Toledo, Brazil
 
-*From circuits to intelligent systems — bridging engineering, research, and real-world AI.*
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabriel-cruz-995ab9191/)
-[![GitHub](https://img.shields.io/badge/GitHub-Folskyy-24292e?style=flat-square&logo=github&logoColor=white)](https://github.com/Folskyy)
+[LinkedIn](https://www.linkedin.com/in/gabriel-cruz-995ab9191/) · [GitHub](https://github.com/Folskyy) · [Mnemo](https://mnem0.tech)
 
 ---
 
-### About Me
+## Academic & Professional Profile
 
-I'm a **Computer Engineering undergraduate at UTFPR, Brazil**, with professional experience in **AI engineering, data science, and software development**.
+I am a Computer Engineering undergraduate at UTFPR with professional experience in AI engineering and a background in scientific initiation research. My work spans the design, implementation and evaluation of intelligent computational systems, from machine learning experiments to applied LLM architectures and backend infrastructure.
 
-My primary research interest is **Text-to-SQL**, particularly the challenges of building reliable, context-aware, and evaluable natural language interfaces to databases.
+My previous research focused on spatiotemporal modeling and retrieval-augmented architectures for Text-to-SQL. I am currently exploring the theoretical foundations of neural architectures and learned representations through independent study, with broader interests in applied mathematics, signal processing and embedded computing.
 
-Beyond research, I enjoy designing and building end-to-end intelligent systems — from model experimentation and backend architecture to deployment and observability.
+## Research Interests
 
-- **Professional:** LLM-powered applications, AI agents, backend engineering, and data systems.
-- **Research:** Text-to-SQL, LLM reliability, structured data reasoning, and evaluation methodologies.
-- **Exploring:** Mixture-of-Experts, semantic routing, adaptive systems, interpretable ML, and efficient ML architectures.
-- **Background:** Computer engineering, electronics, embedded systems, and applied mathematics.
+| Research area | Topics of interest |
+| --- | --- |
+| Neural architectures | Mixture-of-Experts, semantic routing, adaptive computation |
+| Mechanistic interpretability | Superposition, polysemanticity, sparse autoencoders |
+| Representation learning | Latent space geometry, distributed representations |
+| Applied AI | LLM reliability, retrieval-augmented generation, Text-to-SQL evaluation |
+| Intelligent embedded systems | Edge AI, TinyML, efficient inference |
+| Mathematical and computational modeling | Numerical methods, signal processing, spatiotemporal models |
 
-### Research & Current Interests
+## Previous Research
 
-**Text-to-SQL & Natural Language Database Interfaces**
+### Natural Language to SQL Using Retrieval-Augmented Generation
+**LAMIA / UTFPR · Completed in December 2026**
 
-My main research direction focuses on translating natural language into executable SQL through modular, context-aware LLM pipelines.
+Investigated modular retrieval-augmented architectures for translating natural language questions into SQL. The work focused on contextual retrieval, schema grounding, query validation and experimental evaluation of LLM-based database interfaces.
 
-I'm particularly interested in:
+### Spatiotemporal Modeling for Synthetic Data Generation
+**UTFPR · Completed in 2024**
 
-- Schema understanding, context selection, and semantic grounding.
-- Modular architectures for SQL generation and validation.
-- Query correctness, consistency, and reproducible evaluation.
-- Role-aware database access and security constraints.
-- Observability and reliability of LLM-driven database systems.
+Investigated spatial and temporal patterns in location-based social network activity to support synthetic data generation, combining a literature review with computational modeling and prototype development.
 
-**Beyond Text-to-SQL**
+## Conference Publications
 
-I also explore **Mixture-of-Experts (MoE)** architectures, semantic and adaptive routing, and the intersection of machine learning with control and embedded systems.
+**2026** — Cruz, G. V. da. [Transformação de Perguntas em Linguagem Natural para SQL Utilizando Arquiteturas RAG](https://www.even3.com.br/anais/sicite-2026/1720724-transformacao-de-perguntas-em-linguagem-natural-para-sql-utilizando-arquiteturas-rag/). *XXXI Seminário de Iniciação Científica e Tecnológica da UTFPR (SICITE).* Published conference abstract.
 
-### Engineering & Tech Stack
+**2024** — [Modelagem do Padrão Espaço-Temporal da Atividade de Redes Sociais Baseadas em Localização para a Geração de Dados Sintéticos](https://static.even3.com/anais/969202.pdf?v=639029244964617639#page=1). *SEI-SICITE, UTFPR.* Conference proceedings.
 
-| Area | Technologies |
-|---|---|
-| Languages | Python, C/C++, Java, JavaScript, SQL |
-| Machine Learning | PyTorch, TensorFlow, Scikit-learn, Hugging Face Transformers |
-| LLM Engineering | LangGraph, RAG, ChromaDB, OpenAI API, Ollama |
-| Backend & Data | FastAPI, Flask, PostgreSQL, SQL Server |
-| Infrastructure | Docker, GitLab CI/CD |
-| Observability | Langfuse, Prometheus, Grafana |
+## Professional Experience
 
-### Selected Projects
+### Center of Excellence in Artificial Intelligence — CEIA/UFG
+*AI engineering · Enterprise Text-to-SQL systems*
 
-**Text-to-SQL Research — Reliable Natural Language Database Interfaces**
+- Developed and evaluated LLM-based pipelines for natural language access to enterprise databases.
+- Implemented retrieval-augmented generation, persona-aware access controls and SQL validation safeguards.
+- Contributed to agent orchestration, backend integration, observability, automated testing and technical documentation.
+- Investigated failure modes and used experimental findings to improve system reliability and performance.
 
-Research and development of modular LLM pipelines for translating natural language into SQL, with an emphasis on schema understanding, access control, evaluation, and reliability.
+## Selected Projects
 
-*Applied ML Research · LLM Engineering · Database Systems*
+| Project | Description |
+| --- | --- |
+| [Mnemo](https://mnem0.tech) | Personal AI-assisted learning and productivity platform, integrating task prioritization, MCP tools, authentication and backend infrastructure. |
+| [Image Transmission via SDR](https://github.com/Folskyy/transmissao-imagens-sdr) | Academic digital communications project using ADALM-PLUTO, AFSK over NBFM, synchronization, CRC and Reed–Solomon error correction. |
+| [Anime Face Generator](https://github.com/Folskyy/anime-face-generator) | Academic machine learning bootcamp project implementing and training a DCGAN in TensorFlow. |
+| [Social Media Data Generator](https://github.com/Folskyy/social-media-data-generator) | Exploratory computational prototype for synthetic data generation based on spatial, socioeconomic and temporal patterns. |
+| [Calculus III Teaching Assistant Bot](https://github.com/Folskyy/bot-monitoria-calculo3) | Discord-based educational software supporting tutoring queues, study materials and scheduling, with persistent SQLite storage. |
 
-**[Mnemo](https://mnem0.tech) — AI-Assisted Learning & Productivity**
+## Education & Teaching
 
-An evolving application exploring intelligent task organization, adaptive prioritization, and AI-assisted learning workflows.
+**B.Eng. in Computer Engineering — UTFPR**  
+Undergraduate degree in progress · Expected graduation: 2027
 
-*Personal Project · Active Development*
+**Calculus III — Teaching Assistant, UTFPR**  
+Academic tutoring and support in mathematical concepts and problem solving.
 
-**[Calculus III Teaching Assistant Bot](https://github.com/Folskyy/bot-monitoria-calculo3)**
+**Complementary training**
 
-A Discord bot supporting university tutoring through question management, attendance queues, and scheduling.
+- [Machine Learning and AI Bootcamp — LAMIA](https://github.com/Folskyy/lamia): supervised learning, deep learning, NLP and model experimentation.
+- [Full-Stack Development Training — Compass UOL](https://github.com/Folskyy/compass-fullcycle): Java, Spring Boot, React and REST APIs.
 
-*Python · Discord API · SQLite*
+## Technical Competencies
 
-**[Anime Face Generator](https://github.com/Folskyy/anime-face-generator)**
-
-An earlier deep learning project exploring generative adversarial networks for anime-style face generation.
-
-*Deep Learning · GANs*
-
-**[Social Media Data Generator](https://github.com/Folskyy/social-media-data-generator)**
-
-An academic project exploring synthetic social media data generation based on spatial, socioeconomic, and temporal patterns.
-
-*Python · Geospatial Modeling · Data Science*
-
-### GitHub Activity
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Folskyy&show_icons=true&hide_border=true&theme=transparent)
-
----
-
-*Curious by nature. Engineer by training. Always exploring what's next — from hardware to intelligence.*
+| Domain | Technologies and methods |
+| --- | --- |
+| Programming | Python, C, C++, SQL, Java, JavaScript |
+| Machine learning | PyTorch, TensorFlow, scikit-learn, Hugging Face Transformers; fine-tuning, ensembles and model evaluation |
+| LLM engineering | RAG, LangChain, LangGraph, MCP, ChromaDB, Langfuse |
+| Backend and data | FastAPI, PostgreSQL, SQL Server, Redis, Supabase |
+| Infrastructure | Linux, Docker, Git, CI/CD, automated testing |
+| Computer engineering | Digital communications, DSP, electronics, control systems and embedded systems |
