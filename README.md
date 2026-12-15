@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.webp" alt="Scientific network banner" width="100%" />
+  <img src="assets/banner.jpeg" alt="Scientific network banner" width="100%" />
 </p>
 
 # Gabriel Vieira da Cruz
